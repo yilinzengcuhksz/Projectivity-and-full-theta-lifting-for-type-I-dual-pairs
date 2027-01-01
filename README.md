@@ -1,6 +1,6 @@
 Title: Projectivity and full theta lifting for type I dual pairs  
 Authors: Caihua Luo and Yilin Zeng  
-DOI: hexagon:2612.13497v1
+DOI: hexagon:2612.13497v2  
 
 
 Abstract: For a type I dual pair over a $p$-adic field of characteristic zero, let $d$ be the source dimension and $r$ the target Witt index.
